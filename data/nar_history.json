@@ -994,9 +994,9 @@
   "spent": 0,
   "ret": 0,
   "oshi": {
-   "n": 0,
-   "hit": 0,
-   "win": 0
+   "n": 1,
+   "hit": 1,
+   "win": 1
   },
   "ext": {
    "2": {
@@ -1004,32 +1004,32 @@
     "ret": 0
    },
    "3": {
-    "spent": 100,
+    "spent": 200,
     "ret": 0
    }
   },
   "myomi": {
-   "n": 1,
+   "n": 2,
    "hit": 0,
-   "spent": 300,
+   "spent": 600,
    "ret": 0
   },
   "tri": {
-   "n": 2,
+   "n": 4,
    "hit": 0,
-   "spent": 300,
+   "spent": 3100,
    "ret": 0
   },
   "trio": {
-   "n": 4,
+   "n": 6,
    "hit": 0,
-   "spent": 800,
+   "spent": 1900,
    "ret": 0
   },
   "tria": {
-   "n": 0,
+   "n": 1,
    "hit": 0,
-   "spent": 0,
+   "spent": 1000,
    "ret": 0
   }
  }

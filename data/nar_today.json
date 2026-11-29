@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "date_ja": "11/29（日）",
- "generated": "2026-11-29 14:10",
+ "generated": "2026-11-29 14:16",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -2262,6 +2262,17 @@
      "need": 33.105580169677154
     }
    ],
+   "result": {
+    "first": [
+     5
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 5,
     "name": "ミナム",
@@ -2276,6 +2287,10 @@
      "近走の内容（着順・好走した格）が良い",
      "スピード指数（走破タイム）がこの条件で高い"
     ]
+   },
+   "oshi_res": {
+    "hit": true,
+    "win": true
    },
    "pace": {
     "trifecta": [
@@ -2536,6 +2551,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "5-6-7",
+    "trifecta": "5→6→7",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -2679,6 +2710,21 @@
       "p": 0.026040264826646155
      }
     ]
+   },
+   "tri_res": {
+    "bet": 1300,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 500,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
@@ -2733,6 +2779,17 @@
      "need": 12.465345347700497
     }
    ],
+   "result": {
+    "first": [
+     7
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -3020,6 +3077,12 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "6-7-10",
+    "trifecta": "7→6→10",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
    "buys_ext": [
     {
      "no": 9,
@@ -3031,6 +3094,16 @@
      "tier": 3
     }
    ],
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 100,
+     "ret": 0
+    }
+   },
    "myomi": {
     "strong": false,
     "axis": {
@@ -3119,6 +3192,11 @@
      }
     ],
     "total": 300
+   },
+   "myomi_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
    },
    "tri": {
     "bets": [
@@ -3337,6 +3415,21 @@
       "p": 0.04052473886188997
      }
     ]
+   },
+   "tri_res": {
+    "bet": 1500,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 600,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 1000,
+    "ret": 0,
+    "hits": []
    }
   },
   {
