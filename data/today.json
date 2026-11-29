@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "date_ja": "11/29（日）",
- "generated": "2026-11-29 10:59",
+ "generated": "2026-11-29 11:03",
  "decision_min": 8,
  "sample": null,
  "races": [
@@ -3678,6 +3678,20 @@
     }
    ],
    "buys_ext": [],
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    },
+    "4": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "axis": {
     "1": [],
     "2": [],
@@ -4053,7 +4067,18 @@
      "pick": null
     }
    },
+   "pace_res": {
+    "trio": "6-7-13",
+    "trifecta": "6→7→13",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
    "tri": null,
+   "exo_res": {
+    "bet": 800,
+    "ret": 0,
+    "hits": []
+   },
    "asobi": [
     {
      "type": "3連複",
@@ -4079,7 +4104,22 @@
      "p": 0.018848808867180624,
      "ev": 1.027260083261344
     }
-   ]
+   ],
+   "asobi_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
+   },
+   "result": {
+    "first": [
+     6
+    ],
+    "first_name": "ダンシングアワー",
+    "tan": 410,
+    "bet": 0,
+    "ret": 0,
+    "hit": false
+   }
   },
   {
    "id": "202611290804",
