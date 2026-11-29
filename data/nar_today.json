@@ -8160,6 +8160,17 @@
      "need": 12.647209383445094
     }
    ],
+   "result": {
+    "first": [
+     11
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -8440,6 +8451,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "1-3-11",
+    "trifecta": "11→3→1",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -8606,6 +8633,23 @@
       "p": 0.09943261424231635
      }
     ]
+   },
+   "tri_res": {
+    "bet": 1100,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 500,
+    "ret": 2700,
+    "hits": [
+     "1-3-11"
+    ]
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
@@ -8660,6 +8704,17 @@
      "need": 37.2262456346282
     }
    ],
+   "result": {
+    "first": [
+     5
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -8939,6 +8994,22 @@
       "p3": 0.04220758336198216
      }
     ]
+   },
+   "pace_res": {
+    "trio": "2-5-6",
+    "trifecta": "5→6→2",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
    }
   },
   {
