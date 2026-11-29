@@ -478,17 +478,17 @@
   "hits": 0,
   "spent": 300,
   "ret": 0,
-  "a_races": 16,
+  "a_races": 17,
   "a_hits": 1,
-  "a_spent": 6500,
+  "a_spent": 7300,
   "a_ret": 3880,
   "ext": {
    "2": {
-    "spent": 400,
+    "spent": 500,
     "ret": 0
    },
    "3": {
-    "spent": 1700,
+    "spent": 1800,
     "ret": 0
    },
    "4": {
@@ -497,7 +497,7 @@
    }
   },
   "oshi": {
-   "n": 2,
+   "n": 3,
    "hit": 1,
    "win": 0
   },
@@ -507,31 +507,31 @@
     "ret": 0
    },
    "2": {
-    "spent": 300,
+    "spent": 400,
     "ret": 0
    },
    "3": {
-    "spent": 300,
+    "spent": 400,
     "ret": 0
    }
   },
   "w5": null,
   "tri": {
-   "n": 13,
+   "n": 14,
    "hit": 1,
-   "spent": 7200,
+   "spent": 7900,
    "ret": 3410
   },
   "trio": {
-   "n": 7,
+   "n": 8,
    "hit": 1,
-   "spent": 1600,
+   "spent": 1900,
    "ret": 970
   },
   "exo": {
-   "n": 16,
+   "n": 17,
    "hit": 0,
-   "spent": 9400,
+   "spent": 10000,
    "ret": 0
   }
  }
