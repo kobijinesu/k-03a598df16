@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "date_ja": "11/29（日）",
- "generated": "2026-11-29 10:44",
+ "generated": "2026-11-29 10:48",
  "decision_min": 8,
  "sample": null,
  "races": [
@@ -3182,6 +3182,20 @@
      "tier": 4
     }
    ],
+   "ext_res": {
+    "2": {
+     "bet": 100,
+     "ret": 0
+    },
+    "3": {
+     "bet": 400,
+     "ret": 0
+    },
+    "4": {
+     "bet": 100,
+     "ret": 0
+    }
+   },
    "axis": {
     "1": [],
     "2": [],
@@ -3515,7 +3529,18 @@
      "pick": null
     }
    },
+   "pace_res": {
+    "trio": "1-6-10",
+    "trifecta": "10→6→1",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
    "tri": null,
+   "exo_res": {
+    "bet": 700,
+    "ret": 0,
+    "hits": []
+   },
    "asobi": [
     {
      "type": "3連複",
@@ -3525,7 +3550,22 @@
      "p": 0.0151853664986514,
      "ev": 1.2057180999929213
     }
-   ]
+   ],
+   "asobi_res": {
+    "bet": 100,
+    "ret": 0,
+    "hits": []
+   },
+   "result": {
+    "first": [
+     10
+    ],
+    "first_name": "オタヴァ",
+    "tan": 180,
+    "bet": 0,
+    "ret": 0,
+    "hit": false
+   }
   },
   {
    "id": "202611290504",
