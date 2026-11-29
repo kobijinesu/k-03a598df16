@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "date_ja": "11/29（日）",
- "generated": "2026-11-29 16:14",
+ "generated": "2026-11-29 16:23",
  "decision_min": 8,
  "sample": null,
  "races": [
@@ -14090,6 +14090,20 @@
      "tier": 3
     }
    ],
+   "ext_res": {
+    "2": {
+     "bet": 200,
+     "ret": 0
+    },
+    "3": {
+     "bet": 400,
+     "ret": 0
+    },
+    "4": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "axis": {
     "1": [],
     "2": [],
@@ -14451,7 +14465,18 @@
      "pick": null
     }
    },
+   "pace_res": {
+    "trio": "3-5-7",
+    "trifecta": "5→3→7",
+    "trio_rank": 2,
+    "tri_rank": 0
+   },
    "tri": null,
+   "exo_res": {
+    "bet": 900,
+    "ret": 0,
+    "hits": []
+   },
    "asobi": [
     {
      "type": "3連複",
@@ -14477,7 +14502,22 @@
      "p": 0.012420768305719983,
      "ev": 1.0619756901390585
     }
-   ]
+   ],
+   "asobi_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
+   },
+   "result": {
+    "first": [
+     5
+    ],
+    "first_name": "レイピア",
+    "tan": 510,
+    "bet": 0,
+    "ret": 0,
+    "hit": false
+   }
   }
  ],
  "win5": {
