@@ -478,17 +478,17 @@
   "hits": 0,
   "spent": 300,
   "ret": 0,
-  "a_races": 17,
+  "a_races": 18,
   "a_hits": 1,
-  "a_spent": 7300,
+  "a_spent": 7500,
   "a_ret": 3880,
   "ext": {
    "2": {
-    "spent": 500,
+    "spent": 600,
     "ret": 0
    },
    "3": {
-    "spent": 1800,
+    "spent": 1900,
     "ret": 0
    },
    "4": {
@@ -529,9 +529,9 @@
    "ret": 970
   },
   "exo": {
-   "n": 17,
+   "n": 18,
    "hit": 0,
-   "spent": 10000,
+   "spent": 10700,
    "ret": 0
   }
  }
