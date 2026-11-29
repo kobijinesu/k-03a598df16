@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "date_ja": "11/29（日）",
- "generated": "2026-11-29 11:28",
+ "generated": "2026-11-29 11:35",
  "decision_min": 8,
  "sample": null,
  "races": [
@@ -4948,6 +4948,20 @@
     }
    ],
    "buys_ext": [],
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    },
+    "4": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "axis": {
     "1": [],
     "2": [],
@@ -5267,6 +5281,12 @@
      "pick": null
     }
    },
+   "pace_res": {
+    "trio": "4-8-9",
+    "trifecta": "9→4→8",
+    "trio_rank": 2,
+    "tri_rank": 0
+   },
    "tri": {
     "bets": [
      {
@@ -5376,6 +5396,21 @@
      }
     ]
    },
+   "tri_res": {
+    "bet": 600,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
+   },
+   "exo_res": {
+    "bet": 600,
+    "ret": 0,
+    "hits": []
+   },
    "asobi": [
     {
      "type": "3連複",
@@ -5401,7 +5436,22 @@
      "p": 0.01170934758205416,
      "ev": 1.0093457615730685
     }
-   ]
+   ],
+   "asobi_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
+   },
+   "result": {
+    "first": [
+     9
+    ],
+    "first_name": "オプレンシア",
+    "tan": 370,
+    "bet": 0,
+    "ret": 0,
+    "hit": false
+   }
   },
   {
    "id": "202611290805",
