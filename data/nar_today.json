@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "date_ja": "11/30（月）",
- "generated": "2026-11-30 15:57",
+ "generated": "2026-11-30 16:01",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -7045,6 +7045,17 @@
      "need": 69.22510885375877
     }
    ],
+   "result": {
+    "first": [
+     1
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -7318,6 +7329,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "1-2-7",
+    "trifecta": "1→7→2",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -7402,6 +7429,21 @@
       "p": 0.010120009038578938
      }
     ]
+   },
+   "tri_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
@@ -7456,6 +7498,17 @@
      "need": 17.98837443073221
     }
    ],
+   "result": {
+    "first": [
+     3
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 1,
     "name": "ウワサノデコピン",
@@ -7470,6 +7523,10 @@
      "近走の内容（着順・好走した格）が良い",
      "スピード指数（走破タイム）がこの条件で高い"
     ]
+   },
+   "oshi_res": {
+    "hit": false,
+    "win": false
    },
    "pace": {
     "trifecta": [
@@ -7744,6 +7801,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "2-3-9",
+    "trifecta": "3→9→2",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -7946,6 +8019,21 @@
       "p": 0.012359408638146715
      }
     ]
+   },
+   "tri_res": {
+    "bet": 1600,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 600,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
