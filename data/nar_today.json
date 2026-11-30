@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "date_ja": "11/30（月）",
- "generated": "2026-11-30 15:15",
+ "generated": "2026-11-30 15:21",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -5635,6 +5635,17 @@
      "need": 75.7895235928589
     }
    ],
+   "result": {
+    "first": [
+     4
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -5887,6 +5898,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "3-4-6",
+    "trifecta": "4→6→3",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -5978,6 +6005,21 @@
       "p": 0.012994077440694985
      }
     ]
+   },
+   "tri_res": {
+    "bet": 400,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 200,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
@@ -6032,6 +6074,17 @@
      "need": 14.416816712437935
     }
    ],
+   "result": {
+    "first": [
+     5
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 12,
     "name": "ヴィクトールキック",
@@ -6046,6 +6099,10 @@
      "厩舎の最近の成績が良い",
      "斤量・年齢の条件が良い"
     ]
+   },
+   "oshi_res": {
+    "hit": false,
+    "win": false
    },
    "pace": {
     "trifecta": [
@@ -6327,6 +6384,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "2-5-11",
+    "trifecta": "5→2→11",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -6429,6 +6502,21 @@
       "p": 0.03403368797278776
      }
     ]
+   },
+   "tri_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 400,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
