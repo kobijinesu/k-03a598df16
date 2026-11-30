@@ -1914,6 +1914,17 @@
      "need": 32.015460538459884
     }
    ],
+   "result": {
+    "first": [
+     4
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -2173,6 +2184,12 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "1-4-8",
+    "trifecta": "4→8→1",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
    "buys_ext": [
     {
      "no": 2,
@@ -2184,6 +2201,16 @@
      "tier": 3
     }
    ],
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 100,
+     "ret": 0
+    }
+   },
    "myomi": {
     "strong": false,
     "axis": {
@@ -2259,6 +2286,13 @@
     ],
     "total": 300
    },
+   "myomi_res": {
+    "bet": 300,
+    "ret": 190,
+    "hits": [
+     "wide 4-8"
+    ]
+   },
    "tri": {
     "bets": [
      {
@@ -2319,6 +2353,21 @@
       "p": 0.04003052715229739
      }
     ]
+   },
+   "tri_res": {
+    "bet": 200,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
@@ -2373,6 +2422,17 @@
      "need": 47.59842766213711
     }
    ],
+   "result": {
+    "first": [
+     7
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -2638,6 +2698,22 @@
       "p3": 0.08388108109940932
      }
     ]
+   },
+   "pace_res": {
+    "trio": "4-7-8",
+    "trifecta": "7→8→4",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
    }
   },
   {
