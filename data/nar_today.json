@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "date_ja": "12/1（火）",
- "generated": "2026-12-01 14:52",
+ "generated": "2026-12-01 14:55",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -2991,6 +2991,17 @@
      "need": 57.653145903091456
     }
    ],
+   "result": {
+    "first": [
+     6
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 8,
     "name": "プラチナチケット",
@@ -3005,6 +3016,10 @@
      "近走の内容（着順・好走した格）が良い",
      "使われ方（レース間隔）が良い"
     ]
+   },
+   "oshi_res": {
+    "hit": false,
+    "win": false
    },
    "pace": {
     "trifecta": [
@@ -3286,6 +3301,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "5-6-10",
+    "trifecta": "6→5→10",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [],
     "total": 0,
@@ -3331,6 +3362,21 @@
       "p": 0.08166565113742136
      }
     ]
+   },
+   "tri_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 100,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
@@ -3385,6 +3431,17 @@
      "need": 48.96922154620698
     }
    ],
+   "result": {
+    "first": [
+     9
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -3651,6 +3708,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "4-8-9",
+    "trifecta": "9→4→8",
+    "trio_rank": 2,
+    "tri_rank": 3
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -3743,6 +3816,21 @@
       "p": 0.007817100459673387
      }
     ]
+   },
+   "tri_res": {
+    "bet": 500,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
