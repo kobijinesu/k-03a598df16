@@ -1,7 +1,7 @@
 {
  "date": "2026-12-02",
  "date_ja": "12/2（水）",
- "generated": "2026-12-02 14:45",
+ "generated": "2026-12-02 14:50",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -7149,6 +7149,17 @@
      "need": 29.626971226331758
     }
    ],
+   "result": {
+    "first": [
+     4
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 4,
     "name": "ラグーンドリーム",
@@ -7163,6 +7174,10 @@
      "厩舎の最近の成績が良い",
      "斤量・年齢の条件が良い"
     ]
+   },
+   "oshi_res": {
+    "hit": true,
+    "win": true
    },
    "pace": {
     "trifecta": [
@@ -7423,6 +7438,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "2-4-9",
+    "trifecta": "4→9→2",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -7467,6 +7498,21 @@
       "p": 0.038235463338660534
      }
     ]
+   },
+   "tri_res": {
+    "bet": 100,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
@@ -7521,6 +7567,17 @@
      "need": 21.593183578618603
     }
    ],
+   "result": {
+    "first": [
+     6
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -7808,6 +7865,12 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "5-6-11",
+    "trifecta": "6→5→11",
+    "trio_rank": 2,
+    "tri_rank": 0
+   },
    "buys_ext": [
     {
      "no": 2,
@@ -7828,6 +7891,16 @@
      "tier": 3
     }
    ],
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 200,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -8007,6 +8080,21 @@
       "p": 0.017618848456157177
      }
     ]
+   },
+   "tri_res": {
+    "bet": 800,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 800,
+    "ret": 0,
+    "hits": []
    }
   },
   {
