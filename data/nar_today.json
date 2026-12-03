@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "date_ja": "12/3（木）",
- "generated": "2026-12-03 12:30",
+ "generated": "2026-12-03 12:31",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -3022,6 +3022,17 @@
      "need": 15.31370410217243
     }
    ],
+   "result": {
+    "first": [
+     1
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 9,
     "name": "タガノハスビナー",
@@ -3036,6 +3047,10 @@
      "最近のこのコースで有利な枠・脚質に合う",
      "これまでの成績が人気の割に良い"
     ]
+   },
+   "oshi_res": {
+    "hit": true,
+    "win": false
    },
    "pace": {
     "trifecta": [
@@ -3310,6 +3325,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "1-9-10",
+    "trifecta": "1→9→10",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -3409,6 +3440,21 @@
       "p": 0.032904419658340456
      }
     ]
+   },
+   "tri_res": {
+    "bet": 800,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 100,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
