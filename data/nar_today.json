@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "date_ja": "12/3（木）",
- "generated": "2026-12-03 12:50",
+ "generated": "2026-12-03 12:51",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -3509,6 +3509,17 @@
      "need": 64.36011042140501
     }
    ],
+   "result": {
+    "first": [
+     11
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -3796,6 +3807,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "3-4-11",
+    "trifecta": "11→4→3",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -3948,6 +3975,23 @@
       "p": 0.004461824392778706
      }
     ]
+   },
+   "tri_res": {
+    "bet": 1100,
+    "ret": 7780,
+    "hits": [
+     "11→4→3"
+    ]
+   },
+   "trio_res": {
+    "bet": 400,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
@@ -4002,6 +4046,17 @@
      "need": 19.993099301171345
     }
    ],
+   "result": {
+    "first": [
+     6
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 5,
     "name": "テイケイウェリナ",
@@ -4016,6 +4071,10 @@
      "近走の内容（着順・好走した格）が良い",
      "スピード指数（走破タイム）がこの条件で高い"
     ]
+   },
+   "oshi_res": {
+    "hit": false,
+    "win": false
    },
    "pace": {
     "trifecta": [
@@ -4304,6 +4363,12 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "6-7-9",
+    "trifecta": "6→9→7",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
    "buys_ext": [
     {
      "no": 8,
@@ -4315,6 +4380,16 @@
      "tier": 3
     }
    ],
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 100,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [],
     "total": 0,
@@ -4382,6 +4457,21 @@
       "p": 0.05516518760648185
      }
     ]
+   },
+   "tri_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
    }
   },
   {
