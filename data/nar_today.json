@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "date_ja": "12/4（金）",
- "generated": "2026-12-04 16:20",
+ "generated": "2026-12-04 16:22",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -10999,6 +10999,17 @@
      "need": 15.214359205982436
     }
    ],
+   "result": {
+    "first": [
+     6
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 2,
     "name": "ルビーカナロア",
@@ -11013,6 +11024,10 @@
      "厩舎の最近の成績が良い",
      "騎手と厩舎のコンビの成績が良い"
     ]
+   },
+   "oshi_res": {
+    "hit": true,
+    "win": false
    },
    "pace": {
     "trifecta": [
@@ -11245,6 +11260,22 @@
       "p3": 0.05846479641701844
      }
     ]
+   },
+   "pace_res": {
+    "trio": "2-5-6",
+    "trifecta": "6→5→2",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
    }
   },
   {
