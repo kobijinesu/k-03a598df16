@@ -1244,21 +1244,21 @@
    }
   },
   "myomi": {
-   "n": 0,
+   "n": 1,
    "hit": 0,
-   "spent": 0,
+   "spent": 900,
    "ret": 0
   },
   "tri": {
-   "n": 5,
+   "n": 6,
    "hit": 1,
-   "spent": 3700,
+   "spent": 5300,
    "ret": 500
   },
   "trio": {
-   "n": 7,
+   "n": 8,
    "hit": 2,
-   "spent": 2300,
+   "spent": 2600,
    "ret": 590
   },
   "tria": {
