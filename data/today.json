@@ -1524,9 +1524,10 @@
    "post": "12:50",
    "close": "12:48",
    "decide": "12:40",
-   "state": "before",
+   "state": "decided",
    "buys": [],
-   "top": []
+   "top": [],
+   "note": "単勝オッズが取れていない"
   },
   {
    "id": "202612050707",
