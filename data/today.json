@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "date_ja": "12/5（土）",
- "generated": "2026-12-05 15:29",
+ "generated": "2026-12-05 15:39",
  "decision_min": 8,
  "sample": null,
  "races": [
@@ -1706,9 +1706,10 @@
    "post": "15:30",
    "close": "15:28",
    "decide": "15:20",
-   "state": "before",
+   "state": "missed",
    "buys": [],
-   "top": []
+   "top": [],
+   "note": "この時間は予想を出していません"
   },
   {
    "id": "202612050611",
