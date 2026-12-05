@@ -1267,5 +1267,52 @@
    "spent": 2500,
    "ret": 0
   }
+ },
+ {
+  "date": "20261205",
+  "date_ja": "12/5（土）",
+  "bets": 0,
+  "hits": 0,
+  "spent": 0,
+  "ret": 0,
+  "oshi": {
+   "n": 0,
+   "hit": 0,
+   "win": 0
+  },
+  "ext": {
+   "2": {
+    "spent": 100,
+    "ret": 0
+   },
+   "3": {
+    "spent": 200,
+    "ret": 0
+   }
+  },
+  "myomi": {
+   "n": 1,
+   "hit": 0,
+   "spent": 500,
+   "ret": 0
+  },
+  "tri": {
+   "n": 0,
+   "hit": 0,
+   "spent": 0,
+   "ret": 0
+  },
+  "trio": {
+   "n": 0,
+   "hit": 0,
+   "spent": 0,
+   "ret": 0
+  },
+  "tria": {
+   "n": 1,
+   "hit": 0,
+   "spent": 600,
+   "ret": 0
+  }
  }
 ]
