@@ -1286,32 +1286,32 @@
     "ret": 0
    },
    "3": {
-    "spent": 400,
+    "spent": 600,
     "ret": 0
    }
   },
   "myomi": {
-   "n": 2,
-   "hit": 0,
-   "spent": 1000,
-   "ret": 0
+   "n": 3,
+   "hit": 1,
+   "spent": 1500,
+   "ret": 150
   },
   "tri": {
-   "n": 4,
+   "n": 5,
    "hit": 0,
-   "spent": 1900,
+   "spent": 2600,
    "ret": 0
   },
   "trio": {
-   "n": 5,
+   "n": 6,
    "hit": 2,
-   "spent": 1000,
+   "spent": 1200,
    "ret": 630
   },
   "tria": {
-   "n": 3,
+   "n": 4,
    "hit": 0,
-   "spent": 2200,
+   "spent": 2800,
    "ret": 0
   }
  }
