@@ -1,7 +1,7 @@
 {
  "date": "2026-12-06",
  "date_ja": "12/6（日）",
- "generated": "2026-12-06 19:20",
+ "generated": "2026-12-06 19:30",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -4157,9 +4157,10 @@
    "post": "19:40",
    "close": "19:38",
    "decide": "19:30",
-   "state": "before",
+   "state": "decided",
    "buys": [],
-   "top": []
+   "top": [],
+   "note": "オッズがそろわない"
   },
   {
    "id": "202612065410",
