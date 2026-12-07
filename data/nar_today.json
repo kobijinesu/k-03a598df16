@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
  "date_ja": "12/7（月）",
- "generated": "2026-12-07 16:25",
+ "generated": "2026-12-07 16:27",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -8178,6 +8178,17 @@
      "need": 22.075047600906004
     }
    ],
+   "result": {
+    "first": [
+     11
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -8465,6 +8476,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "3-11-12",
+    "trifecta": "11→12→3",
+    "trio_rank": 1,
+    "tri_rank": 2
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -8599,6 +8626,25 @@
       "p": 0.038492531347617855
      }
     ]
+   },
+   "tri_res": {
+    "bet": 1100,
+    "ret": 3040,
+    "hits": [
+     "11→12→3"
+    ]
+   },
+   "trio_res": {
+    "bet": 500,
+    "ret": 2440,
+    "hits": [
+     "3-11-12"
+    ]
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
@@ -8653,6 +8699,17 @@
      "need": 27.31149574744561
     }
    ],
+   "result": {
+    "first": [
+     3
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -8926,6 +8983,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "3-6-9",
+    "trifecta": "3→9→6",
+    "trio_rank": 1,
+    "tri_rank": 2
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -9002,6 +9075,23 @@
       "p": 0.04061469274226151
      }
     ]
+   },
+   "tri_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 100,
+    "ret": 650,
+    "hits": [
+     "3-6-9"
+    ]
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
