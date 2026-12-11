@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "date_ja": "12/11（金）",
- "generated": "2026-12-11 16:20",
+ "generated": "2026-12-11 16:22",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -10390,6 +10390,17 @@
      "need": 16.842225382923257
     }
    ],
+   "result": {
+    "first": [
+     4
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -10662,6 +10673,22 @@
       "p3": 0.04696091415459242
      }
     ]
+   },
+   "pace_res": {
+    "trio": "4-5-8",
+    "trifecta": "4→8→5",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
    }
   },
   {
