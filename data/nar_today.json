@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "date_ja": "12/11（金）",
- "generated": "2026-12-11 20:15",
+ "generated": "2026-12-11 20:21",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -18839,6 +18839,17 @@
      "need": 34.4096738167478
     }
    ],
+   "result": {
+    "first": [
+     7
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 2,
     "name": "ブルーシンフォニー",
@@ -18853,6 +18864,10 @@
      "騎手の最近の成績が良い",
      "最近のこのコースで有利な枠・脚質に合う"
     ]
+   },
+   "oshi_res": {
+    "hit": false,
+    "win": false
    },
    "pace": {
     "trifecta": [
@@ -19120,6 +19135,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "4-7-8",
+    "trifecta": "7→4→8",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -19197,6 +19228,21 @@
       "p": 0.016836914226128336
      }
     ]
+   },
+   "tri_res": {
+    "bet": 200,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 200,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
