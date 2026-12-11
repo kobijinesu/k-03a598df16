@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "date_ja": "12/11（金）",
- "generated": "2026-12-11 12:45",
+ "generated": "2026-12-11 12:50",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -2143,6 +2143,17 @@
      "need": 17.10373803182211
     }
    ],
+   "result": {
+    "first": [
+     4
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 8,
     "name": "ハーティパーティ",
@@ -2157,6 +2168,10 @@
      "最近のこのコースで有利な枠・脚質に合う",
      "スピード指数（走破タイム）がこの条件で高い"
     ]
+   },
+   "oshi_res": {
+    "hit": false,
+    "win": false
    },
    "pace": {
     "trifecta": [
@@ -2431,6 +2446,12 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "4-6-9",
+    "trifecta": "4→9→6",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
    "buys_ext": [
     {
      "no": 10,
@@ -2442,6 +2463,16 @@
      "tier": 2
     }
    ],
+   "ext_res": {
+    "2": {
+     "bet": 100,
+     "ret": 0
+    },
+    "3": {
+     "bet": 100,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [],
     "total": 0,
@@ -2611,6 +2642,21 @@
       "p": 0.01151226631753112
      }
     ]
+   },
+   "tri_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 200,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 1000,
+    "ret": 0,
+    "hits": []
    }
   },
   {
