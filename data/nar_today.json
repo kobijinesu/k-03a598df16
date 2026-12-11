@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "date_ja": "12/11（金）",
- "generated": "2026-12-11 15:20",
+ "generated": "2026-12-11 15:21",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -7545,6 +7545,17 @@
      "need": 18.282004234866207
     }
    ],
+   "result": {
+    "first": [
+     9
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 11,
     "name": "ダックリン",
@@ -7559,6 +7570,10 @@
      "スピード指数（走破タイム）がこの条件で高い",
      "最近のこのコースで有利な枠・脚質に合う"
     ]
+   },
+   "oshi_res": {
+    "hit": true,
+    "win": false
    },
    "pace": {
     "trifecta": [
@@ -7847,6 +7862,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "7-9-11",
+    "trifecta": "9→7→11",
+    "trio_rank": 2,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "myomi": {
     "strong": false,
     "axis": {
@@ -7922,6 +7953,11 @@
     ],
     "total": 300
    },
+   "myomi_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
+   },
    "tri": {
     "bets": [
      {
@@ -7975,6 +8011,21 @@
       "p": 0.07242158604172143
      }
     ]
+   },
+   "tri_res": {
+    "bet": 100,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 100,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
