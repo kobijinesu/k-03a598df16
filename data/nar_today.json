@@ -1790,6 +1790,17 @@
      "need": 27.319711306723093
     }
    ],
+   "result": {
+    "first": [
+     3
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "pace": {
     "trifecta": [
      {
@@ -2062,6 +2073,22 @@
       "p3": 0.020404985246295814
      }
     ]
+   },
+   "pace_res": {
+    "trio": "2-3-7",
+    "trifecta": "3→2→7",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
    }
   },
   {
