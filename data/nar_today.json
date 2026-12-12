@@ -1,7 +1,7 @@
 {
  "date": "2026-12-12",
  "date_ja": "12/12（土）",
- "generated": "2026-12-12 16:50",
+ "generated": "2026-12-12 16:57",
  "decision_min": 10,
  "decision_label": "発走10分前",
  "kind": "nar",
@@ -3015,6 +3015,17 @@
      "need": 12.36213735327304
     }
    ],
+   "result": {
+    "first": [
+     11
+    ],
+    "first_name": "",
+    "tan": 0,
+    "bet": 0,
+    "ret": 0,
+    "hit": false,
+    "src": "速報"
+   },
    "oshi": {
     "no": 11,
     "name": "サイモンプレジール",
@@ -3029,6 +3040,10 @@
      "スピード指数（走破タイム）がこの条件で高い",
      "騎手の最近の成績が良い"
     ]
+   },
+   "oshi_res": {
+    "hit": true,
+    "win": true
    },
    "pace": {
     "trifecta": [
@@ -3310,6 +3325,22 @@
      }
     ]
    },
+   "pace_res": {
+    "trio": "8-10-11",
+    "trifecta": "11→10→8",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "tri": {
     "bets": [
      {
@@ -3354,6 +3385,21 @@
       "p": 0.11419263648812474
      }
     ]
+   },
+   "tri_res": {
+    "bet": 100,
+    "ret": 0,
+    "hits": []
+   },
+   "trio_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
+   },
+   "tria_res": {
+    "bet": 0,
+    "ret": 0,
+    "hits": []
    }
   },
   {
