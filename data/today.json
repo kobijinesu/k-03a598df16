@@ -1,7 +1,7 @@
 {
  "date": "2026-12-12",
  "date_ja": "12/12（土）",
- "generated": "2026-12-12 09:54",
+ "generated": "2026-12-12 10:03",
  "decision_min": 8,
  "sample": null,
  "races": [
@@ -758,6 +758,20 @@
     }
    ],
    "buys_ext": [],
+   "ext_res": {
+    "2": {
+     "bet": 0,
+     "ret": 0
+    },
+    "3": {
+     "bet": 0,
+     "ret": 0
+    },
+    "4": {
+     "bet": 0,
+     "ret": 0
+    }
+   },
    "axis": {
     "1": [],
     "2": [],
@@ -1112,7 +1126,18 @@
      "pick": null
     }
    },
+   "pace_res": {
+    "trio": "3-12-15",
+    "trifecta": "12→3→15",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
    "tri": null,
+   "exo_res": {
+    "bet": 500,
+    "ret": 0,
+    "hits": []
+   },
    "asobi": [
     {
      "type": "3連単",
@@ -1154,7 +1179,22 @@
      "p": 0.011273442923622689,
      "ev": 1.0010817316176948
     }
-   ]
+   ],
+   "asobi_res": {
+    "bet": 500,
+    "ret": 0,
+    "hits": []
+   },
+   "result": {
+    "first": [
+     12
+    ],
+    "first_name": "ペアレンツハート",
+    "tan": 490,
+    "bet": 0,
+    "ret": 0,
+    "hit": false
+   }
   },
   {
    "id": "202612120701",
