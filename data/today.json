@@ -1,7 +1,7 @@
 {
  "date": "2026-12-12",
  "date_ja": "12/12（土）",
- "generated": "2026-12-12 16:23",
+ "generated": "2026-12-12 16:33",
  "decision_min": 8,
  "sample": null,
  "races": [
@@ -21676,6 +21676,20 @@
      "tier": 4
     }
    ],
+   "ext_res": {
+    "2": {
+     "bet": 200,
+     "ret": 0
+    },
+    "3": {
+     "bet": 200,
+     "ret": 0
+    },
+    "4": {
+     "bet": 200,
+     "ret": 0
+    }
+   },
    "axis": {
     "1": [],
     "2": [],
@@ -22037,7 +22051,18 @@
      "pick": "slow"
     }
    },
+   "pace_res": {
+    "trio": "3-8-14",
+    "trifecta": "14→3→8",
+    "trio_rank": 0,
+    "tri_rank": 0
+   },
    "tri": null,
+   "exo_res": {
+    "bet": 900,
+    "ret": 0,
+    "hits": []
+   },
    "asobi": [
     {
      "type": "3連複",
@@ -22063,7 +22088,22 @@
      "p": 0.013897561783377957,
      "ev": 1.047876158466698
     }
-   ]
+   ],
+   "asobi_res": {
+    "bet": 300,
+    "ret": 0,
+    "hits": []
+   },
+   "result": {
+    "first": [
+     14
+    ],
+    "first_name": "ワイドグンサ",
+    "tan": 670,
+    "bet": 0,
+    "ret": 0,
+    "hit": false
+   }
   }
  ],
  "win5": {
