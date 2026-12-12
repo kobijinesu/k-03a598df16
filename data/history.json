@@ -678,9 +678,9 @@
   "hits": 0,
   "spent": 200,
   "ret": 0,
-  "a_races": 12,
+  "a_races": 13,
   "a_hits": 1,
-  "a_spent": 5500,
+  "a_spent": 5600,
   "a_ret": 3640,
   "ext": {
    "2": {
@@ -717,21 +717,21 @@
   },
   "w5": null,
   "tri": {
-   "n": 9,
+   "n": 10,
    "hit": 2,
-   "spent": 8300,
+   "spent": 8800,
    "ret": 10270
   },
   "trio": {
-   "n": 8,
+   "n": 9,
    "hit": 3,
-   "spent": 2300,
+   "spent": 2400,
    "ret": 10260
   },
   "exo": {
-   "n": 12,
+   "n": 13,
    "hit": 1,
-   "spent": 7700,
+   "spent": 8300,
    "ret": 9920
   }
  }
