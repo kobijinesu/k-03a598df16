@@ -674,25 +674,25 @@
  {
   "date": "20261212",
   "date_ja": "12/12（土）",
-  "bets": 0,
+  "bets": 2,
   "hits": 0,
-  "spent": 0,
+  "spent": 200,
   "ret": 0,
-  "a_races": 6,
+  "a_races": 7,
   "a_hits": 0,
-  "a_spent": 2400,
+  "a_spent": 3100,
   "a_ret": 0,
   "ext": {
    "2": {
-    "spent": 100,
+    "spent": 300,
     "ret": 0
    },
    "3": {
-    "spent": 100,
+    "spent": 300,
     "ret": 0
    },
    "4": {
-    "spent": 0,
+    "spent": 200,
     "ret": 0
    }
   },
@@ -703,35 +703,35 @@
   },
   "axis": {
    "1": {
-    "spent": 0,
+    "spent": 100,
     "ret": 0
    },
    "2": {
-    "spent": 0,
+    "spent": 100,
     "ret": 0
    },
    "3": {
-    "spent": 0,
+    "spent": 100,
     "ret": 0
    }
   },
   "w5": null,
   "tri": {
-   "n": 4,
+   "n": 5,
    "hit": 1,
-   "spent": 2900,
+   "spent": 4100,
    "ret": 3330
   },
   "trio": {
-   "n": 4,
+   "n": 5,
    "hit": 2,
-   "spent": 1000,
+   "spent": 1600,
    "ret": 7600
   },
   "exo": {
-   "n": 6,
+   "n": 7,
    "hit": 0,
-   "spent": 3900,
+   "spent": 4500,
    "ret": 0
   }
  }
